@@ -95,7 +95,7 @@ half [16] |
 30, | #Recovery Phase Angle
 94, | #Hitbox Size Related
 16, | #Hitbox Size Related
--60       #Hitbox Size Related
+-10       #Hitbox Size Related
 word [8] |
 0x8D6392E9, 0x93AA93CB, 0x82AB0000, 0x00000000, 0x00000000, 0x00000000, 0x00000000, 0x00000000 #Unused Charge Title
 byte [2] |
@@ -106,7 +106,7 @@ half [16] |
 0, |  #Knockback Velocity
 0, |   #Knockback Angle
 0, |   #Homing
-16, |   #Startup Phase Duration (+3 for # of Frames)
+15, |   #Startup Phase Duration (+3 for # of Frames)
 18, |   #Attack Phase Duration (+1 for # of Frames)
 12, |   #Recovery Phase Duration
 115, |   #Startup Phase Speed

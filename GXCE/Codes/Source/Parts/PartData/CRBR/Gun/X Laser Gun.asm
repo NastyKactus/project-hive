@@ -61,10 +61,10 @@ half[3] |
 0 #????
 #First Phase
 half[2] |
-11, | #Phase Duration
+9, | #Phase Duration
 0 #Padding
 float[4] |
-0.344, | #Phase Speed
+0.42, | #Phase Speed
 0.0, | #Horizontal Homing
 0.05, | #Vertical Homing
 0.15 #Shot Size
@@ -88,7 +88,7 @@ half[2] |
 float[4] |
 0.001, | #Phase Speed
 1.0, | #Horizontal Homing
-0.01, | #Vertical Homing
+0.5, | #Vertical Homing
 0.15 #Shot Size
 byte[2] |
 24, | #Lingering Hitbox Duration
@@ -189,10 +189,10 @@ half[3] |
 0 #????
 #First Phase
 half[2] |
-8, | #Phase Duration
+9, | #Phase Duration
 0 #Padding
 float[4] |
-0.315, | #Phase Speed
+0.36, | #Phase Speed
 0.0, | #Horizontal Homing
 0.05, | #Vertical Homing
 0.15 #Shot Size
@@ -216,7 +216,7 @@ half[2] |
 float[4] |
 0.001, | #Phase Speed
 1.0, | #Horizontal Homing
-0.01, | #Vertical Homing
+0.5, | #Vertical Homing
 0.15 #Shot Size
 byte[2] |
 24, | #Lingering Hitbox Duration

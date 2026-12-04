@@ -20,9 +20,10 @@ BuildTitle:
 ""
 PartDescription:
     String|
-"Increases Jump Speed.
-Increases Gravity.
-Decreases Landing Lag."
+"Increases jump speed and
+gravity. Decreases landing
+lag from normal jumps and
+after dashing."
 RoboBytes:
 byte [16] |
 0, | #Illegal Toggle 

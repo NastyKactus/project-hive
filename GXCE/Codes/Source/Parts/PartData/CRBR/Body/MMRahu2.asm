@@ -50,7 +50,7 @@ byte[22] |
 100, | #Pod Damage
 100, | #Gun Endlag
 2, 4, 6, | #Reduced, Unmodified, and Boosted Air Dash Startup
-8, 12, 16, | #Reduced, Unmodified, and Boosted Dash Landing Lag
+7, 10, 13, | #Reduced, Unmodified, and Boosted Dash Landing Lag
 4, | #Air Dash Type(00 = Normal Air Dash, 01 = Continuous Jump, 02 = LS)
 0    #Number of Continuous Jumps
 half[3] |
@@ -70,7 +70,7 @@ half [38] |
 7, 12, 17, | #Reduced, Unmodified, and Boosted Jump Speed
 90, 110, 140, | #Reduced, Unmodified, and Boosted Lateral Air Speed
 100, 200, 400, | #Reduced, Unmodified, and Boosted Air Acceleration
-10, 15, 20, | #Reduced, Unmodified, and Boosted Landing Lag
+8, 12, 16, | #Reduced, Unmodified, and Boosted Landing Lag
 50, 75, 100, | #Reduced, Unmodified, and Boosted Gravity
 48, | #Collision Box Size Related
 40, | #Collision Box Size Related
@@ -86,14 +86,14 @@ half [16] |
 145, |  #Charge Damage
 180, |  #Knockback Velocity
 75, |   #Knockback Angle
-0, |   #Homing
+5, |   #Homing
 16, |   #Startup Phase Duration (+3 for # of Frames)
-13, |   #Attack Phase Duration (+1 for # of Frames)
+15, |   #Attack Phase Duration (+1 for # of Frames)
 30, |   #Recovery Phase Duration
-105, |   #Startup Phase Speed
+90, |   #Startup Phase Speed
 335, |  #Attack Phase Speed
 25, |   #Recovery Phase Speed
-155, |    #Startup Phase Angle
+160, |    #Startup Phase Angle
 -10, |    #Attack Phase Angle
 -40, |  #Recovery Phase Angle
 40, |   #Hitbox Size Related

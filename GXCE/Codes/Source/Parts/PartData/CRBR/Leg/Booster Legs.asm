@@ -35,11 +35,11 @@ byte [16] |
 100, | #Air Accel 
 100, | #Landing Lag 
 100, | #Gravity 
-150, | #Dash Startup 
+200, | #Dash Startup 
 100, | #Dash Landing Lag 
 215, | #Continuous Jump Height 
 50, | #Dash Duration 
-200, | #Dash Speed 
+250, | #Dash Speed 
 0xFF  #Filler Data
 ExtraBytes:
 byte [5] 5, 5, 5, 5, 5   #Stat Line

@@ -135,7 +135,7 @@ half[2] |
 5, | #Phase Duration
 0 #Padding
 float[4] |
-0.075, | #Phase Speed
+0.09, | #Phase Speed
 0.0, | #Horizontal Homing
 0.0, | #Vertical Homing
 0.34 #Shot Size
@@ -263,7 +263,7 @@ half[2] |
 5, | #Phase Duration
 0 #Padding
 float[4] |
-0.075, | #Phase Speed
+0.09, | #Phase Speed
 0.0, | #Horizontal Homing
 0.0, | #Vertical Homing
 0.34 #Shot Size

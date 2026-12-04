@@ -20,12 +20,12 @@ BuildTitle:
 ""
 PartDescription:
     String|
-"Moderately increases the
-distance and massively 
-increases the speed of 
-dashes. Limits lateral air 
-speed and  air acceleration.
-Slows down jumps."
+"Increases the speed of
+dashes without lowering the
+distance they cover. Limits
+other air mobility, including
+jump speed, air acceleration
+and lateral air speed."
 RoboBytes:
 byte [16] |
 0, | #Illegal Toggle 
@@ -41,8 +41,8 @@ byte [16] |
 100, | #Dash Startup 
 100, | #Dash Landing Lag 
 250, | #Continuous Jump Height 
-75, | #Dash Duration 
-225, | #Dash Speed 
+100, | #Dash Duration 
+200, | #Dash Speed 
 0xFF  #Filler Data
 ExtraBytes:
 byte [5] 5, 5, 5, 5, 5   #Stat Line

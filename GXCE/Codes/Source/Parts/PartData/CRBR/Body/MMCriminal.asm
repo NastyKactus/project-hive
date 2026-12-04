@@ -50,7 +50,7 @@ byte[22] |
 100, | #Pod Damage
 100, | #Gun Endlag
 3, 5, 7, | #Reduced, Unmodified, and Boosted Air Dash Startup
-8, 12, 16, | #Reduced, Unmodified, and Boosted Dash Landing Lag
+7, 10, 13, | #Reduced, Unmodified, and Boosted Dash Landing Lag
 4, | #Air Dash Type(00 = Normal Air Dash, 01 = Continuous Jump, 02 = LS)
 0 #Number of Continuous Jumps
 half[3] |
@@ -70,7 +70,7 @@ half [38] |
 7, 12, 17, | #Reduced, Unmodified, and Boosted Jump Speed
 90, 110, 140, | #Reduced, Unmodified, and Boosted Lateral Air Speed
 100, 200, 400, | #Reduced, Unmodified, and Boosted Air Acceleration
-10, 15, 20, | #Reduced, Unmodified, and Boosted Landing Lag
+8, 12, 16, | #Reduced, Unmodified, and Boosted Landing Lag
 50, 75, 100, | #Reduced, Unmodified, and Boosted Gravity
 40, | #Collision Box Size Related
 50, | #Collision Box Size Related
@@ -98,7 +98,7 @@ half [16] |
 36, | #Recovery Phase Angle
 94, | #Hitbox Size Related
 16, | #Hitbox Size Related
--60       #Hitbox Size Related
+-10       #Hitbox Size Related
 word [8] |
 0x8D6392E9, 0x93AA93CB, 0x82AB0000, 0x00000000, 0x00000000, 0x00000000, 0x00000000, 0x00000000 #Unused Charge Title
 byte [2] |

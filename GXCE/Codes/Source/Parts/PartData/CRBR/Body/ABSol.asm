@@ -84,7 +84,7 @@ half [16] |
 10, | #Homing
 6, | #Startup Phase Duration (+3 for # of Frames)
 10, | #Attack Phase Duration (+1 for # of Frames)
-38, | #Recovery Phase Duration
+34, | #Recovery Phase Duration
 315, | #Startup Phase Speed
 185, | #Attack Phase Speed
 80, | #Recovery Phase Speed

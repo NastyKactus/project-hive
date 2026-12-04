@@ -54,7 +54,7 @@ half[3] |
 byte[6] |
 3, | #Number of Air Dashes
 0, | #SV Air Dash Toggle
--13, | #Air Dash Angle
+-9, | #Air Dash Angle
 10, 18, 26 #Reduced, Unmodified, and Boosted Air Dash Length
 half [38] |
 70, 130, 190, | #Reduced, Unmodified, and Boosted Air Dash Speed
@@ -64,7 +64,7 @@ half [38] |
 45, 80, 130, | #Reduced, Unmodified, and Boosted Ground Turning
 130, 210, 280, | #Reduced, Unmodified, and Boosted Jump Height
 3, 5, 7, | #Reduced, Unmodified, and Boosted Jump Speed
-105, 140, 175, | #Reduced, Unmodified, and Boosted Lateral Air Speed
+105, 135, 165, | #Reduced, Unmodified, and Boosted Lateral Air Speed
 45, 75, 105, | #Reduced, Unmodified, and Boosted Air Acceleration
 6, 12, 20, | #Reduced, Unmodified, and Boosted Landing Lag
 60, 115, 170, | #Reduced, Unmodified, and Boosted Gravity

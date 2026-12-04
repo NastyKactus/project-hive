@@ -44,8 +44,8 @@ byte[22] |
 100, | #Bomb Damage
 100, | #Pod Damage
 100, | #Gun Endlag
-1, 3, 5, | #Reduced, Unmodified, and Boosted Air Dash Startup
-4, 6, 10, | #Reduced, Unmodified, and Boosted Dash Landing Lag
+1, 4, 7, | #Reduced, Unmodified, and Boosted Air Dash Startup
+4, 8, 12, | #Reduced, Unmodified, and Boosted Dash Landing Lag
 0, | #Air Dash Type(00 = Normal Air Dash, 01 = Continuous Jump, 02 = LS)
 0    #Number of Continuous Jumps
 half[3] |
@@ -53,7 +53,7 @@ half[3] |
 byte[6] |
 6, | #Number of Air Dashes
 0, | #SV Air Dash Toggle
--9, | #Air Dash Angle
+-12, | #Air Dash Angle
 16, 23, 30    #Reduced, Unmodified, and Boosted Air Dash Length
 half [38] |
 75, 150, 180, | #Reduced, Unmodified, and Boosted Air Dash Speed

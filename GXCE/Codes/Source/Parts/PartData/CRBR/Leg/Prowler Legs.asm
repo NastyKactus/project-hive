@@ -20,15 +20,17 @@ BuildTitle:
 ""
 PartDescription:
     String|
-"Increases Dash Speed.
-Increases Runspeed."
+"Increases top speed and
+turning on the ground, 
+alongside air dash speed.
+Reduces jump height."
 RoboBytes:
 byte [16] |
 0, | #Illegal Toggle 
 200, | #Ground Speed
 100, | #Ground Accel 
-100, | #Ground Turning
-100, | #Jump Height
+200, | #Ground Turning
+50, | #Jump Height
 100, | #Jump Speed 
 100, | #Lateral Air Speed 
 100, | #Air Accel 

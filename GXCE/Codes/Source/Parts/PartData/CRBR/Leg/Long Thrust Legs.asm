@@ -20,7 +20,8 @@ BuildTitle:
 ""
 PartDescription:
     String|
-"Increase dash length."
+"Significantly increases
+dash length."
 RoboBytes:
 byte [16] |
 0, | #Illegal Toggle 
@@ -36,7 +37,7 @@ byte [16] |
 100, | #Dash Startup 
 100, | #Dash Landing Lag 
 200, | #Continuous Jump Height 
-200, | #Dash Duration 
+250, | #Dash Duration 
 100, | #Dash Speed 
 0xFF  #Filler Data
 ExtraBytes:
